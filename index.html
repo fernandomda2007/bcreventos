@@ -2530,6 +2530,131 @@
         font-size: 0.84rem;
       }
     }
+
+    /* Enquadramento de celular e tablet. */
+    @media (max-width: 1023px) {
+      :root {
+        --panel-pad: 24px;
+        --shell-gap: 12px;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      body {
+        width: 100%;
+        padding: 0 0 calc(84px + env(safe-area-inset-bottom, 0px));
+        overflow-x: hidden;
+      }
+
+      .page-shell,
+      .atmospheric-panel {
+        width: 100%;
+        min-width: 0;
+      }
+
+      .atmospheric-panel,
+      .atmospheric-panel.ivory-surface {
+        border-inline: none;
+        border-radius: 0;
+      }
+
+      .volumetric-orb {
+        max-width: 100vw;
+      }
+
+      .site-header-shell.is-scrolled {
+        width: calc(100% - 16px);
+        top: calc(8px + env(safe-area-inset-top, 0px));
+      }
+
+      .site-header-shell.is-scrolled .site-header {
+        padding: 8px 12px;
+      }
+
+      .hero-copy {
+        padding: 16px var(--panel-pad) 14px;
+        gap: 10px;
+      }
+
+      .hero-eyebrow {
+        max-width: 100%;
+        padding: 5px 10px;
+        margin-bottom: 8px;
+        font-size: 0.76rem;
+      }
+
+      .hero-title {
+        font-size: clamp(1.65rem, 9vw, 2.5rem);
+        line-height: 1.04;
+      }
+
+      .hero-editorial-accent {
+        font-size: clamp(1.9rem, 10.25vw, 3rem);
+        line-height: 1.04;
+        margin-top: 2px;
+      }
+
+      .hero-media {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        min-height: 190px;
+        max-height: 31svh;
+      }
+
+      .hero-actions-mobile {
+        padding: 14px var(--panel-pad) 18px;
+        gap: 8px;
+      }
+
+      .mobile-stage {
+        width: 100%;
+        height: clamp(250px, 46svh, 380px);
+      }
+
+      .mobile-stage img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .service-module {
+        padding: 16px;
+        flex-wrap: wrap;
+      }
+
+      .module-action-btn {
+        flex-shrink: 0;
+        margin-inline-start: auto;
+      }
+
+      .inline-field-row .text-input {
+        min-width: 0;
+        max-width: 100%;
+        flex: 1 1 190px;
+      }
+
+      .map-stage-pad {
+        padding: 0 var(--panel-pad) 22px;
+      }
+
+      .map-wrapper,
+      .map-wrapper iframe {
+        min-height: 260px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      :root {
+        --panel-pad: 16px;
+      }
+
+      .inline-field-row .text-input {
+        width: 100%;
+        flex-basis: 100%;
+      }
+    }
   </style>
 </head>
 <body>
